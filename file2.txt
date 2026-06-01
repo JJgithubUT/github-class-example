@@ -2,3 +2,4 @@ Probando segundo editor con la consola de comandos de git
 
 Generando nuevos cambios para commit 2
 
+Intentando generar conflictos rama main -> netflix
