@@ -1,1 +1,4 @@
 Probando segundo editor con la consola de comandos de git
+
+Generando nuevos cambios para commit 2
+
