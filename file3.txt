@@ -1,1 +1,2 @@
 Edición de archivos posterior al first commit "added files"
+Intentando hacer un error en el git, rama netflix posible 2° commit
